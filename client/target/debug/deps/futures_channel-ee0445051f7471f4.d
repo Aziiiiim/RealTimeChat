@@ -1,0 +1,10 @@
+/home/azim/Documents/ProjetDev/RealTimeChat/client/target/debug/deps/libfutures_channel-ee0445051f7471f4.rmeta: /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/lib.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/lock.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/mpsc/mod.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/mpsc/queue.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/mpsc/sink_impl.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/oneshot.rs
+
+/home/azim/Documents/ProjetDev/RealTimeChat/client/target/debug/deps/futures_channel-ee0445051f7471f4.d: /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/lib.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/lock.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/mpsc/mod.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/mpsc/queue.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/mpsc/sink_impl.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/oneshot.rs
+
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/lib.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/lock.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/mpsc/mod.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/mpsc/queue.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/mpsc/sink_impl.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-channel-0.3.19/src/oneshot.rs:

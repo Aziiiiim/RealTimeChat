@@ -1,0 +1,10 @@
+/home/azim/Documents/UI/AdvProg/Modules/module10-Tutorial3/client/target/wasm32-unknown-unknown/release/deps/libserde_wasm_bindgen-aa7b0c26df0cba06.rmeta: /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/lib.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/de.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/error.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/ser.rs
+
+/home/azim/Documents/UI/AdvProg/Modules/module10-Tutorial3/client/target/wasm32-unknown-unknown/release/deps/libserde_wasm_bindgen-aa7b0c26df0cba06.rlib: /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/lib.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/de.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/error.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/ser.rs
+
+/home/azim/Documents/UI/AdvProg/Modules/module10-Tutorial3/client/target/wasm32-unknown-unknown/release/deps/serde_wasm_bindgen-aa7b0c26df0cba06.d: /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/lib.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/de.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/error.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/ser.rs
+
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/lib.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/de.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/error.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-wasm-bindgen-0.3.1/src/ser.rs:

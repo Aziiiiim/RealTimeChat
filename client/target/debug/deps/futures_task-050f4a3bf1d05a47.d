@@ -1,0 +1,11 @@
+/home/azim/Documents/ProjetDev/RealTimeChat/client/target/debug/deps/libfutures_task-050f4a3bf1d05a47.rmeta: /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/lib.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/spawn.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/arc_wake.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/waker.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/waker_ref.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/future_obj.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/noop_waker.rs
+
+/home/azim/Documents/ProjetDev/RealTimeChat/client/target/debug/deps/futures_task-050f4a3bf1d05a47.d: /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/lib.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/spawn.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/arc_wake.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/waker.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/waker_ref.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/future_obj.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/noop_waker.rs
+
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/lib.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/spawn.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/arc_wake.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/waker.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/waker_ref.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/future_obj.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.19/src/noop_waker.rs:

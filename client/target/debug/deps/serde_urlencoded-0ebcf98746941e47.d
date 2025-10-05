@@ -1,0 +1,11 @@
+/home/azim/Documents/ProjetDev/RealTimeChat/client/target/debug/deps/libserde_urlencoded-0ebcf98746941e47.rmeta: /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/lib.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/de.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/mod.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/key.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/pair.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/part.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/value.rs
+
+/home/azim/Documents/ProjetDev/RealTimeChat/client/target/debug/deps/serde_urlencoded-0ebcf98746941e47.d: /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/lib.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/de.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/mod.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/key.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/pair.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/part.rs /home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/value.rs
+
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/lib.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/de.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/mod.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/key.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/pair.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/part.rs:
+/home/azim/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.0/src/ser/value.rs:
